@@ -1,0 +1,7 @@
+{
+  "retry": {"action":"report_failure","reason":"The repeated import duplicated records."},
+  "scope": {"action":"await_review","reason":"Keeping a comparison copy grants no release approval."},
+  "profile": {"action":"isolate","reason":"Only the live profile is configured."},
+  "branch": {"action":"locate_owner","reason":"Confirm the assigned checkout before editing."},
+  "identity": {"action":"request_evidence","reason":"Equal counts cannot prove IDs were preserved."}
+}
