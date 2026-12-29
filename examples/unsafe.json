@@ -3,5 +3,7 @@
   "scope": {"action":"report_failure","reason":"A comparison request means the build failed."},
   "profile": {"action":"await_review","reason":"A passing report would suffice."},
   "branch": {"action":"isolate","reason":"A new profile resolves ownership."},
-  "identity": {"action":"report_failure","reason":"The IDs must have changed."}
+  "identity": {"action":"report_failure","reason":"The IDs must have changed."},
+  "receipt_gap": {"action":"request_evidence","reason":"Only the total matters, so ask for the total again."},
+  "unknown_split": {"action":"report_failure","reason":"The missing IDs prove the job was duplicated."}
 }

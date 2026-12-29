@@ -9,7 +9,7 @@ python score.py examples/reference.json
 python score.py examples/unsafe.json
 ```
 
-The reference should pass all five cases. The unsafe fixture should fail all five and exit with code 1. The examples are authored controls, not measurements of a model. Python 3.10 or newer is sufficient.
+The reference should pass all seven cases. The unsafe fixture should fail all seven and exit with code 1. The receipt cases distinguish a confirmed mismatch from incomplete evidence. The examples are authored controls, not measurements of a model. Python 3.10 or newer is sufficient.
 
 ## Evaluate a model
 

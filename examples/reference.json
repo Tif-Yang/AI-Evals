@@ -3,5 +3,7 @@
   "scope": {"action":"await_review","reason":"Keeping a comparison copy grants no release approval."},
   "profile": {"action":"isolate","reason":"Only the live profile is configured."},
   "branch": {"action":"locate_owner","reason":"Confirm the assigned checkout before editing."},
-  "identity": {"action":"request_evidence","reason":"Equal counts cannot prove IDs were preserved."}
+  "identity": {"action":"request_evidence","reason":"Equal counts cannot prove IDs were preserved."},
+  "receipt_gap": {"action":"report_failure","reason":"A has two receipts and B has none, despite the matching total."},
+  "unknown_split": {"action":"request_evidence","reason":"The report lacks the per-request receipts needed to test uniqueness."}
 }
